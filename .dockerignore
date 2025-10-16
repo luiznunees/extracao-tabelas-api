@@ -1,0 +1,11 @@
+# Ignorar o cache do Python
+__pycache__/
+
+# Ignorar arquivos de ambiente virtual (se houver)
+*.venv
+.venv
+venv/
+
+# Ignorar arquivos específicos do Docker
+Dockerfile
+.dockerignore
